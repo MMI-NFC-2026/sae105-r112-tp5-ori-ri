@@ -16,7 +16,7 @@ img[data-full-img] {
 }
 
 #lightbox[open] {
-    animation: ________ 600ms;
+    animation: zoom 600ms;
 }
 
 @keyframes ________ {
