@@ -19,17 +19,18 @@ img[data-full-img] {
     animation: zoom 600ms;
 }
 
-@keyframes ________ {
+@keyframes zoom {
     from {
         transform: scale(0.1);
     }
 }
 
 dialog#lightbox::backdrop {
-    animation: _______ 3s;
+    background: salmon;
+    animation: fade 3s;
 }
 
-@keyframes ________ {
+@keyframes fade {
     from {
         opacity: 0;
     }
