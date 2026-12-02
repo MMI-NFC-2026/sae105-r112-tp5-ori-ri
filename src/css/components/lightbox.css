@@ -37,5 +37,9 @@ dialog#lightbox::backdrop {
 }
 
 #lightbox img {
-
+    display: block;
+    width: 90vw;
+    height: 90vh;
+    object-fit: contain;
+    border-radius: 8px;
 }
