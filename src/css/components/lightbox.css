@@ -1,3 +1,40 @@
 /**
 * Lightbox
 */
+
+img[data-full-img] {
+    cursor: pointer;
+}
+
+#lightbox {
+    padding: 0;
+    border: none;
+    background: transparent;
+    max-width: 95vw;
+    max-height: 95vh;
+    cursor: pointer;
+}
+
+#lightbox[open] {
+    animation: ________ 600ms;
+}
+
+@keyframes ________ {
+    from {
+        transform: scale(0.1);
+    }
+}
+
+dialog#lightbox::backdrop {
+    animation: _______ 3s;
+}
+
+@keyframes ________ {
+    from {
+        opacity: 0;
+    }
+}
+
+#lightbox img {
+
+}
